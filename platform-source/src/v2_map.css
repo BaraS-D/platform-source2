@@ -1,0 +1,29 @@
+/* map */
+.land{fill:var(--land)} .water{fill:var(--water)} .blockr{fill:var(--block)}
+.roadE{stroke:var(--road-edge);stroke-width:15;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.roadF{stroke:var(--road);stroke-width:11;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.gridl{stroke:var(--grid);stroke-width:1}
+.perim{fill:var(--accent);fill-opacity:.06;stroke:var(--accent);stroke-width:3;stroke-dasharray:14 8}
+.draft{fill:none;stroke:var(--warn);stroke-width:3;stroke-dasharray:6 5}
+.dpt{fill:var(--warn)}
+.rng{fill:var(--op);fill-opacity:.08;stroke:var(--op);stroke-opacity:.55;stroke-width:1.5;stroke-dasharray:5 5}
+.rng.cam{fill:var(--cam);stroke:var(--cam)}
+.route{fill:none;stroke-width:4;stroke-dasharray:11 7;stroke-linecap:round;stroke-linejoin:round}
+.route.evac{stroke:var(--rr)} .route.pat{stroke:var(--pt)}
+.resp{fill:none;stroke-width:2.5;stroke-dasharray:3 6;stroke-linecap:round}
+.gap{fill:none;stroke:var(--bad);stroke-width:2.5}
+.f-cp{fill:var(--cp)} .f-op{fill:var(--op)} .f-pt{fill:var(--pt)} .f-rr{fill:var(--rr)} .f-med{fill:var(--med)} .f-cmd{fill:var(--cmd)} .f-ast{fill:var(--ast)}
+.f-cam{fill:var(--cam)} .f-brr{fill:var(--brr)} .f-gen{fill:var(--gen)} .f-comm{fill:var(--comm)} .f-amb{fill:var(--amb)} .f-fire{fill:var(--fire)} .f-eod{fill:var(--eod)} .f-k9{fill:var(--k9)} .f-rally{fill:var(--rally)}
+.f-cp,.f-op,.f-pt,.f-rr,.f-med,.f-cmd,.f-ast,.f-cam,.f-brr,.f-gen,.f-comm,.f-amb,.f-fire,.f-eod,.f-k9,.f-rally{stroke:var(--halo);stroke-width:2;stroke-linejoin:round}
+.wh{fill:#fff} .whs{stroke:#fff;fill:none}
+.cmd-in{stroke:var(--halo);fill:none}
+.ent-s{stroke:var(--ent);stroke-width:5;fill:none;stroke-linecap:round}
+.u{cursor:grab}
+.lbl{font-family:var(--font-body);font-size:13px;font-weight:600;text-anchor:middle;fill:var(--ink);paint-order:stroke;stroke:var(--halo);stroke-width:4;stroke-linejoin:round}
+.sel{fill:none;stroke:var(--accent);stroke-width:3;stroke-dasharray:5 4}
+.pulse{fill:var(--bad);fill-opacity:.18;stroke:var(--bad);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pl 1.8s ease-out infinite}
+.incdot{fill:var(--bad);stroke:var(--halo);stroke-width:2}
+.scale{stroke:var(--ink);stroke-width:3;fill:none}
+.etat{font-size:12px;font-weight:600;text-anchor:middle;fill:var(--ink);paint-order:stroke;stroke:var(--halo);stroke-width:4;font-family:var(--font-body)}
+@keyframes pl{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.8);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}

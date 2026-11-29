@@ -1,0 +1,48 @@
+<div class="app" id="app" hidden>
+  <header class="hero">
+    <div class="brand">
+      <div class="logoWrap" id="logoWrap"></div>
+      <div class="titles">
+        <div class="orgline" id="orgline"></div>
+        <h1>منصة عمليات الشرطة</h1>
+      </div>
+    </div>
+    <div class="scnbar" id="scnbar"></div>
+    <div class="who" id="who"></div>
+  </header>
+
+  <section class="view" id="vMap">
+    <div class="main">
+      <section class="stage">
+        <div class="mapwrap" id="mapwrap">
+          <div class="board" id="board"><svg id="svg" class="mapsvg" viewBox="0 0 1000 640" role="img" aria-label="خريطة العمليات"><g id="gBase"></g><g id="gLbl"></g><g id="gMap"></g></svg></div>
+          <div id="mapnote" hidden>الخرائط الواقعية (شوارع وأقمار صناعية) غير متاحة الآن. عند تشغيل المنصة على الخادم تُجلب عبره وتُخزَّن فيه، فتبقى المناطق التي عُرضت سابقاً متاحة دون اتصال. وإلى ذلك يظهر مخطط مبسّط.</div><div id="attr" hidden></div>
+          <div class="mapbar" id="mapbar"></div>
+          <div class="toolbar" id="toolbar"></div>
+          <div class="zoom"><button data-act="zin" aria-label="تكبير">+</button><button class="fit" data-act="zfit" aria-label="العراق كامل" title="العراق كامل">⌂</button><button data-act="zout" aria-label="تصغير">−</button></div>
+          <div class="mapbot"><div class="statusbar" id="status"></div><div class="selbar" id="selbar" hidden></div></div>
+          <div class="readout" id="readout"></div>
+        </div>
+      </section>
+      <aside class="panel" id="panel">
+        <button class="phandle" data-act="ptog" aria-label="إظهار أو إخفاء اللوحة"><i></i></button>
+        <div class="strip" id="strip"></div>
+        <div class="seg" id="tabs" role="tablist"></div>
+        <div id="pane"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="view" id="vScen" hidden></section>
+  <section class="view" id="vUsers" hidden></section>
+
+  <p class="foot">المنصة للتخطيط والتدريب على الطاولة وتحسين التنسيق، وليست نظاماً معتمداً. التنفيذ الفعلي يكون حسب أوامر الجهة المسؤولة وبالتنسيق مع قيادتها، والأولوية دائماً لسلامة المدنيين. الأوقات المحسوبة تقديرية.</p>
+</div>
+
+<nav id="rail" aria-label="التنقل بين الواجهات" hidden>
+  <div class="railP" id="railP"><div class="railIn" id="railIn"></div></div>
+  <button class="railH" id="railH" aria-expanded="false" aria-label="القائمة الجانبية"><i></i></button>
+</nav>
+<div class="gate" id="login" hidden></div>
+<div class="modalbg" id="modal" hidden></div>
+<div id="toast" role="status" hidden></div>

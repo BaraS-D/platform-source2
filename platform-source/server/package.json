@@ -1,0 +1,1 @@
+{ "name": "police-ops-platform", "version": "5.0.0", "private": true, "scripts": { "start": "node --no-warnings server.js" }, "engines": { "node": ">=22.5" } }
